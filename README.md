@@ -1,3 +1,6 @@
+# cisco-vlan-router-on-a-stick
+
+
 Inter-VLAN Routing (Router on a Stick)
 
 A Cisco Packet Tracer lab with one switch, one router and eight PCs split into two VLANs (IT and SALES). The VLANs keep the two groups on separate networks, and the router lets them communicate through inter-VLAN routing.
